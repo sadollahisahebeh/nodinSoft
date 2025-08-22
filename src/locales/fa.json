@@ -1,0 +1,53 @@
+{
+  "greeting": {
+    "morning": "صبح بخیر ☀️",
+    "afternoon": "عصر بخیر 🌤",
+    "night": "شب بخیر 🌙"
+  },
+  "time": "ساعت فعلی",
+  "theme": {
+    "label": "انتخاب تم",
+    "dark": "تیره",
+    "light": "روشن"
+  },
+  "lang": {
+    "label": "انتخاب زبان",
+    "fa": "فارسی",
+    "en": "انگلیسی"
+  },
+  "buttons":{
+    "save" :"ذخیره ",
+    "cancle" : "انصراف"
+  },
+  "tabs":{
+    "Dashboard" : "پروفایل",
+    "Todos" : "وظایف",
+    "Weather" : "آب و هوا",
+    "Profile" : "پروفایل"
+  },
+  "titleList":{
+    "title" : "لیست وظایف"
+  },
+   "buttonsAdd":{
+    "add" : "افزودن "
+  },
+  "List":{
+    "newlist":"افزودن آیتم جدید"
+  },
+  "warning":{
+    "textWarning" :"آیا مطمعن هستید میخواهید حذف کنید؟"
+  },
+  "btnDelete":{
+    "cancel":"لغو",
+    "delete" :"حذف"
+  },
+  "selectedProvince":{
+    "province":"استان را انتخاب کنید"
+  },
+  "selectedCity":{
+    "city":"شهر را انتخاب کنید"
+  },
+  "message":{
+    "save":" ذخیره شد"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "greeting": {
+    "morning": "Good Morning ☀️",
+    "afternoon": "Good Afternoon 🌤",
+    "night": "Good Evening 🌙"
+  },
+  "time": "Current Time",
+  "theme": {
+    "label": "Choose Theme",
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "lang": {
+    "label": "Choose Language",
+    "fa": "Persian",
+    "en": "English"
+  },
+  "buttons":{
+    "save" :" save",
+    "cancle" : "cancle"
+  },
+  "tabs":{
+    "Dashboard" : "Dashboard",
+    "Todos" : "Todos",
+    "Weather" : "Weather",
+    "Profile" : "Profile"
+  },
+ "titleList":{
+    "title" : "TODO list "
+  },
+  "buttonsAdd":{
+    "add" : "add"
+  },
+  "List":{
+    "newlist":" add new list "
+  },
+"warning":{
+    "textWarning" :"  are you sure you want to delete? "
+  },
+  "btnDelete":{
+    "cancel":"cancel",
+    "delete" :"delete"
+  },
+  "selectedProvince":{
+    "province":" select province  "
+  },
+  "selectedCity":{
+    "city":" select city"
+  },
+   "message":{
+    "save":" saved "
+  }
+}
