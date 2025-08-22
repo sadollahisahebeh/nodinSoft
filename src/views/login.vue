@@ -41,8 +41,12 @@
     <div class="bg-blue-darken-2 pa-2 d-flex justify-center">
       <img src="../assets/img/logo.png" alt="logo" style="width: 300px; height: auto">
     </div>
+    <div>
     <v-sheet class="mx-auto" max-width="300">
-      <v-form validate-on="submit lazy" @submit.prevent="submit">
+      <div class="d-flex justify-center">
+        <span class="text-h6 font-weight-bold text-grey-darken-2">ورود کاربر</span>
+      </div>
+      <v-form validate-on="submit lazy" @submit.prevent="submit" class="mt-4">
         <v-text-field dir="rtl" v-model="userName" variant="solo" autofocus class="name text-right"
           label="نام نام خانوادگی">
         </v-text-field>
@@ -56,6 +60,7 @@
         </v-btn>
       </v-form>
     </v-sheet>
+    </div>
   </div>
 </template>
 
